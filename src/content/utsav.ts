@@ -306,7 +306,7 @@ export const utsav = {
     {
       title: "Clubhouse",
       text: "6,620 sq.ft across levels for fitness, indoor games, lounge, and guest rooms.",
-      image: "/images/amenities/clubhouse.webp",
+      image: "/images/amenities/clubhouse-day.webp",
     },
     {
       title: "Swimming pool",

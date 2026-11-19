@@ -53,7 +53,7 @@ export default function AboutPage() {
 
       <section className="bg-white">
         <div className="mx-auto grid max-w-6xl gap-4 px-4 pb-14 sm:grid-cols-2 sm:px-8">
-          <figure className="relative aspect-4/3 overflow-hidden bg-cream">
+          <figure className="relative aspect-video overflow-hidden bg-cream">
             <Photo
               src="/images/community.webp"
               alt="Dasara Utsav villa street"
@@ -65,10 +65,10 @@ export default function AboutPage() {
               The community
             </figcaption>
           </figure>
-          <figure className="relative aspect-4/3 overflow-hidden bg-cream">
+          <figure className="relative aspect-video overflow-hidden bg-cream">
             <Photo
-              src="/images/amenities/clubhouse.webp"
-              alt="Dasara Utsav clubhouse"
+              src="/images/amenities/clubhouse-night.webp"
+              alt="Dasara Utsav clubhouse at dusk"
               fill
               className="object-cover"
               sizes="(min-width: 640px) 50vw, 100vw"

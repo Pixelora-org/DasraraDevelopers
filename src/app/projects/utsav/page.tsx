@@ -7,6 +7,7 @@ import { EnquireForm } from "@/components/enquire-form";
 export const metadata: Metadata = {
   title: "Dasara Utsav",
   description: utsav.intro,
+  alternates: { canonical: "/projects/utsav" },
 };
 
 export default function UtsavPage() {

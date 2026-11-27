@@ -1,10 +1,7 @@
 import { cookies } from "next/headers";
+import { ownerPassword } from "@/lib/owner-password";
 
 export const OWNER_COOKIE = "dasara_owner";
-
-export function ownerPassword() {
-  return process.env.OWNER_PASSWORD || "DasaraOwner2026";
-}
 
 export function contactEmails() {
   const fromEnv = process.env.CONTACT_EMAIL;
@@ -19,5 +16,6 @@ export function contactEmails() {
 
 export async function isOwnerAuthed() {
   const jar = await cookies();
-  return jar.get(OWNER_COOKIE)?.value === ownerPassword();
+  const password = ownerPassword();
+  return password !== null && jar.get(OWNER_COOKIE)?.value === password;
 }

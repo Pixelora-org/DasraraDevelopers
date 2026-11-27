@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "About",
   description:
     "Dasara Developers builds community villas in East Bengaluru.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

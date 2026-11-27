@@ -20,11 +20,14 @@ export default function OwnerLoginPage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ password }),
       });
-      if (!res.ok) throw new Error("Invalid password");
+      if (res.status === 503) {
+        throw new Error("Owner access is not configured. Contact the site administrator.");
+      }
+      if (!res.ok) throw new Error("That password is not correct.");
       router.replace("/owner");
       router.refresh();
-    } catch {
-      setError("That password is not correct.");
+    } catch (error) {
+      setError(error instanceof Error ? error.message : "Unable to sign in.");
     } finally {
       setPending(false);
     }

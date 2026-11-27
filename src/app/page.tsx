@@ -1,7 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Photo } from "@/components/photo";
 import { site } from "@/content/site";
 import { utsav } from "@/content/utsav";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function HomePage() {
   return (

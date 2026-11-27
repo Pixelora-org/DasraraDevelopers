@@ -5,6 +5,7 @@ import { EnquireForm } from "@/components/enquire-form";
 export const metadata: Metadata = {
   title: "Contact",
   description: "Schedule a Dasara Utsav site visit or speak with Dasara Developers in Bengaluru.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {
